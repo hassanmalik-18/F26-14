@@ -1,0 +1,2 @@
+Income 50000 Income Lunch 20260104
+Expense 4000 Food Lunch 20260104
